@@ -40,7 +40,7 @@ jobs:
           EXPO_PUBLIC_DOMAIN: ks-team-app1.onrender.com
         run: |
           chmod +x gradlew
-          ./gradlew assembleRelease --refresh-dependencies || ./gradlew assembleRelease --refresh-dependencies
+          ./gradlew assembleRelease --refresh-dependencies || ./gradlew assembleRelease --refresh-dependencies --refresh-dependencies || ./gradlew assembleRelease --refresh-dependencies
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
