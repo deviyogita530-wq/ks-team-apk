@@ -1463,7 +1463,7 @@ export default function MessagesScreen() {
           <Pressable style={styles.startBtn} onPress={() => setShowNewModal(true)}>
             <Text style={styles.startBtnText}>Send message</Text>
           </Pressable>
-        </RNAnimated.View>
+        </Animated.View>
       ) : (
         <FlatList
           data={conversations} keyExtractor={c => String(c.id)}
@@ -1489,7 +1489,7 @@ export default function MessagesScreen() {
                   <Ionicons name="camera-outline" size={22} color={Colors.dark.textMuted} />
                 )}
               </Pressable>
-            </RNAnimated.View>
+            </Animated.View>
           )}
         />
       )}
